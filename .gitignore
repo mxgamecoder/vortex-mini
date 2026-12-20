@@ -1,0 +1,6 @@
+index.original.js
+node_modules/
+.deps/
+session/
+storage/
+backups/

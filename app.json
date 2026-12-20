@@ -1,0 +1,17 @@
+{
+  "name": "Vortex Mini",
+  "description": "Vortex Mini WhatsApp Bot",
+  "repository": "https://github.com/mxgamecoder/vortex-mini.git",
+  "stack": "container",
+  "addons": [
+    {
+      "plan": "heroku-postgresql"
+    }
+  ],
+  "env": {
+    "SESSION_ID": {
+      "description": "Must begin with 'VORTEX-MINI:~'.",
+      "required": true
+    }
+  }
+}
