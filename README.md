@@ -14,14 +14,15 @@
 
 ## Pair links
 
-Pair your number and copy the session ID:
+Pair your number and copy the session ID (or pair directly inside **Vortex Cloud**):
 
-[![Server 1](https://img.shields.io/badge/Server-1-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://vortex-pair-site.lumorapp.name.ng)
+[![Server 1](https://img.shields.io/badge/Server-1-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://vortex-pair-site.lumorapp.app)
 
 ## Deploy
 
 | Platform | |
 |---|---|
+| Vortex Cloud | [![Deploy on Vortex Cloud](https://img.shields.io/badge/Deploy-Vortex%20Cloud-059669?style=for-the-badge)](https://vortex-cloud.lumorapp.app) |
 | Lumora | [![Deploy on Lumora](https://img.shields.io/badge/Deploy-Lumora-111111?style=for-the-badge)](https://lumorapp.app) |
 | Heroku | [![Deploy to Heroku](https://img.shields.io/badge/Deploy-Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)](https://heroku.com/deploy?template=https://github.com/mxgamecoder/vortex-mini) |
 | Railway | [![Deploy to Railway](https://img.shields.io/badge/Deploy-Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://railway.app/new/template?template=https://github.com/mxgamecoder/vortex-mini) |
