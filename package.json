@@ -24,7 +24,7 @@
     "install:deps": "npm install --legacy-peer-deps",
     "install:force": "npm install --force",
     "panel": "npm install --legacy-peer-deps && node index.js",
-    "start": "node --expose-gc --max-old-space-size=64 --optimize-for-size index.js",
+    "start": "node --expose-gc --max-old-space-size=64 --optimize-for-size --v8-pool-size=1 index.js",
     "start:gc": "node --expose-gc --max-old-space-size=512 --max-semi-space-size=8 index.js",
     "start:high": "node --max-old-space-size=1024 index.js",
     "start:low": "node --expose-gc --max-old-space-size=256 --max-semi-space-size=8 --optimize-for-size index.js",
